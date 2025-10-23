@@ -1,0 +1,33 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.30717.126
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LS MI Service", "LS MI Service.csproj", "{2A90C97B-D52F-44FE-A9BB-442D78840583}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2A90C97B-D52F-44FE-A9BB-442D78840583}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2A90C97B-D52F-44FE-A9BB-442D78840583}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2A90C97B-D52F-44FE-A9BB-442D78840583}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2A90C97B-D52F-44FE-A9BB-442D78840583}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D60B0425-CEE9-4705-A8B0-245393EE9075}
+	EndGlobalSection
+	GlobalSection(TeamFoundationVersionControl) = preSolution
+		SccNumberOfProjects = 2
+		SccEnterpriseProvider = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
+		SccTeamFoundationServer = https://m9-group.visualstudio.com/
+		SccLocalPath0 = .
+		SccProjectUniqueName1 = LS\u0020MI\u0020Service.csproj
+		SccLocalPath1 = .
+	EndGlobalSection
+EndGlobal
